@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .inputs input {
+            width:50px;
+            padding: 1rem;
+            font-weight: bold;
+            font-size:1.1rem;
+        }
+        .inputs {
+            padding-bottom: 1rem;
+        }
+    </style>
+</head>
+<body style="background-color:rgb(233, 228, 228);">
+    <section style="display: flex;flex-direction: column; justify-content: center; align-items: center;min-height: auto;  max-width:360px;margin-inline: auto; min-height:100vh;">
+        <div style="background-color: white; padding:2rem; border-radius: 2rem 2rem 10rem 2rem;">
+            <div class="inputs" style="border-bottom: 1px black solid;font-weight: bold; display: flex; gap:3rem;">
+                <input class="day" type="text" placeholder="DD">
+                <input class="month" type="text" placeholder="MM">
+                <input class="year" type="text" placeholder="YYYY">
+            </div>
+            <button class="calculate-btn">Calculate</button>
+            <div style="display: flex; flex-direction: column; align-items: start; justify-content: center;">
+                <div style="display: flex;align-items: center;">
+                    <div class="js-years" style="color: blue; font-size:5rem; font-weight: 900; font-family: sans-serif;font-style: italic;">--</div>
+                    <div style="font-weight: 900;font-family: sans-serif; font-size:3rem; font-style: italic;">years</div>
+                </div>
+                 <div style="display: flex;align-items: center;">
+                    <div class="js-months" style="color: blue; font-size:5rem; font-weight: 900; font-family: sans-serif; font-style: italic;">--</div>
+                    <div style="font-weight: 900;font-family: sans-serif; font-size:3rem; font-style: italic;">months</div>
+                </div>
+                <div style="display: flex;align-items: center;">
+                    <div class="js-day" style="color: blue; font-size:5rem; font-weight: 900; font-family: sans-serif; font-style: italic;">--</div>
+                    <div style="font-weight: 900;font-family: sans-serif; font-size:3rem;font-style: italic;">days</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="ageCalculator.js" type="module"></script>
+</body>
+</html>
